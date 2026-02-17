@@ -37,8 +37,12 @@ can get started:
 - **Email:** support@90daykorean.com
 - **X:** [@90DayKorean](https://twitter.com/90daykorean)
 - **Youtube:** [@90DayKorean](https://www.youtube.com/90daykoreanofficial/)
-- **Facebook:**[@90DayKorean](https://www.facebook.com/90DayKorean)
-- **Pinterest:**[@90DayKorean](https://www.pinterest.com/90daykorean/)
-- **Reddit:**[@90DayKorean](https://www.reddit.com/user/90DayKoreanOfficial/))
+- **Instagram:** [@90DayKorean](https://www.instagram.com/90daykorean/)
+- **Facebook:** [@90DayKorean](https://www.facebook.com/90DayKorean)
+- **Pinterest:** [@90DayKorean](https://www.pinterest.com/90daykorean/)
+- **Reddit:** [@90DayKorean](https://www.reddit.com/user/90DayKoreanOfficial/)
+- **TikTok:** [@90DayKorean](https://www.tiktok.com/@90daykorean/)
+- **LinkedIn:** [@90DayKorean](https://www.linkedin.com/company/90daykorean/)
+
 
 Join us and make learning Korean a breeze! 🎉
